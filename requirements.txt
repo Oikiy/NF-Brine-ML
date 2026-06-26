@@ -1,0 +1,13 @@
+ax-platform
+hdbscan
+imbalanced-learn
+matplotlib
+numpy
+openpyxl
+pandas
+scikit-learn
+scikit-optimize
+scipy
+seaborn
+shap
+torch
